@@ -1,0 +1,43 @@
+{
+  "title": "Code, results and predictions for: Explainable Deep Learning for Detecting Cyberattacks in IoT Networks Using Short Sequences of Network Traffic",
+  "upload_type": "software",
+  "description": "<p>Code, per-run results, statistical outputs, per-flow predictions and figures for the manuscript \"Explainable Deep Learning for Detecting Cyberattacks in IoT Networks Using Short Sequences of Network Traffic\", submitted to <em>Discover Internet of Things</em>.</p><p>Flows of the NF-BoT-IoT dataset are grouped by connection (source address, destination address, transport protocol) into non-overlapping windows without using labels, and evaluated with group-disjoint stratified 4-fold cross-validation repeated over four seeds (16 splits). The archive contains the Google Colab notebooks, the windowing and fold modules, a script that recomputes all summary tables, confidence intervals and 62 paired statistical comparisons from the 624 stored runs, McNemar tests, confusion matrices, SHAP and LIME outputs, the CPU deployment profile, and the figures. The NF-BoT-IoT dataset is not redistributed (doi:10.48610/62e6d80).</p>",
+  "creators": [
+    {
+      "name": "Kwari, Mustapha Ismail"
+    },
+    {
+      "name": "Rajkumar, N."
+    },
+    {
+      "name": "Selvarathi, C."
+    },
+    {
+      "name": "Abdulkadir, Rabiu Aliyu"
+    },
+    {
+      "name": "Mansur, Muhammad Salahudeen"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Internet of Things",
+    "intrusion detection",
+    "network traffic",
+    "NetFlow",
+    "NF-BoT-IoT",
+    "deep learning",
+    "explainable artificial intelligence",
+    "SHAP",
+    "LIME"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48610/62e6d80",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "version": "1.0.0"
+}
