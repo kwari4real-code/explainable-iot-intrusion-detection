@@ -1,0 +1,33 @@
+{
+ "seed": 0,
+ "split": {
+  "seed": 0,
+  "fold": 0
+ },
+ "n_explain": 300,
+ "n_background": 50,
+ "kernel_nsamples": 400,
+ "lime_num_features": 10,
+ "lime_num_samples": 2000,
+ "shap_version": "0.54.1",
+ "xgboost_explained_per_class": [
+  60,
+  60,
+  60,
+  60,
+  60
+ ],
+ "cnn_bilstm_explained_windows_per_class": [
+  60,
+  60,
+  60,
+  60,
+  27
+ ],
+ "cnn_bilstm_kernelshap_seconds": 95.1,
+ "shap_rank_agreement": {
+  "spearman_rho": 0.33333333333333326,
+  "p": 0.34659350708733405,
+  "n_features": 10
+ }
+}

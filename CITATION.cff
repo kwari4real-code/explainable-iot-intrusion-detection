@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Code and results for: Explainable Deep Learning for Detecting Cyberattacks in IoT Networks Using Short Sequences of Network Traffic"
+type: software
+authors:
+  - family-names: Kwari
+    given-names: Mustapha Ismail
+  - family-names: Rajkumar
+    given-names: N.
+  - family-names: Selvarathi
+    given-names: C.
+  - family-names: Abdulkadir
+    given-names: Rabiu Aliyu
+  - family-names: Mansur
+    given-names: Muhammad Salahudeen
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+keywords: [Internet of Things, intrusion detection, NetFlow, NF-BoT-IoT, CNN-BiLSTM, data leakage]

@@ -1,0 +1,17 @@
+{
+ "python": "3.13.18",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "cpu_count": 2,
+ "ram_GB": 12.7,
+ "tensorflow": "2.21.0",
+ "xgboost": "3.4.1",
+ "sklearn": "1.6.1",
+ "numpy": "2.4.6",
+ "inference_device": "CPU only (GPU hidden)",
+ "n_latency_calls": 200,
+ "n_warmup_calls": 20,
+ "batch": 1024,
+ "n_timed_batches": 5,
+ "n_warmup_batches": 3,
+ "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz"
+}

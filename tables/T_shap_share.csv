@@ -1,0 +1,11 @@
+feature,XGBoost,CNN-BiLSTM
+Packets in,1.71,6.13
+Packets out,3.09,1.65
+Flow duration,6.3,16.68
+TCP flags,6.41,7.17
+Transport protocol,6.58,4.92
+Bytes out,8.26,0.84
+Source port,9.57,8.11
+Bytes in,13.19,1.41
+Application protocol (L7),21.11,34.81
+Destination port,23.78,18.26

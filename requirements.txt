@@ -1,0 +1,11 @@
+# analysis/compute_statistics.py needs only numpy, pandas and scipy.
+numpy>=2.0
+pandas>=2.2
+scipy>=1.11
+# The notebooks (Google Colab) used these versions:
+# tensorflow==2.21.0
+# xgboost==3.4.1
+# scikit-learn==1.6.1
+# imbalanced-learn
+# shap==0.54.1
+# lime==0.2.0.1

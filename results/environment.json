@@ -1,0 +1,19 @@
+{
+ "python": "3.13.18",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "processor": "x86_64",
+ "cpu_count": 2,
+ "ram_GB": 12.7,
+ "tensorflow": "2.21.0",
+ "xgboost": "3.4.1",
+ "sklearn": "1.6.1",
+ "numpy": "2.4.6",
+ "pandas": "2.2.3",
+ "shap": "0.54.1",
+ "lime": "0.2.0.1",
+ "train_device": "1 GPU (Tesla T4)",
+ "n_latency_calls": 200,
+ "note": "params for XGBoost = tree nodes; LogisticRegression = coefficients",
+ "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+ "gpu": "Tesla T4, 15360 MiB"
+}
