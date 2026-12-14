@@ -4,8 +4,7 @@ Code, per-run results and statistical outputs for the manuscript
 
 > M. I. Kwari, N. Rajkumar, C. Selvarathi, R. A. Abdulkadir and M. S. Mansur, "Explainable Deep Learning for Detecting Cyberattacks in IoT Networks Using Short Sequences of Network Traffic", submitted to *Discover Internet of Things*.
 
-Archived version: Zenodo (DOI assigned on release).
-
+Archived version: Zenodo, https://doi.org/10.5281/zenodo.25210551
 ## What is in this repository
 
 | Folder | Contents |
