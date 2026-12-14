@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+# dataset is not redistributed
+*.parquet
+NF-BoT-IoT*.csv
+preds/
+final_models/
